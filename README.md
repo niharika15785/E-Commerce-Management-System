@@ -1,1 +1,24 @@
-A Java-based E-Commerce Management System that allows users to manage products, customers, shopping carts, and orders. The project is developed using Core Java and Object-Oriented Programming concepts.
+E-Commerce Management System
+
+Project Description
+
+The E-Commerce Management System is a Java-based application designed to manage online shopping activities.
+
+Technologies Used
+
+- Java
+- Object-Oriented Programming (OOP)
+- Eclipse IDE
+
+Features
+
+- Customer Registration
+- Customer Login
+- Product Management
+- Shopping Cart
+- Order Management
+- Payment Management
+
+Project Type
+
+Console-Based Java Application
