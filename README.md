@@ -1,0 +1,1 @@
+A Java-based E-Commerce Management System that allows users to manage products, customers, shopping carts, and orders. The project is developed using Core Java and Object-Oriented Programming concepts.
